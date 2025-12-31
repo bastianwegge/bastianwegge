@@ -1,20 +1,12 @@
 # Hey, I'm Bastian
 
-I build things for the web at [Crossbow](https://crossbow.de).
+Senior software developer and founder of [Crossbow GmbH](https://crossbow.de), helping teams build reliable software since 2013.
 
-Currently working with TypeScript, Astro, React, and whatever else gets the job done.
+I specialize in full-stack development across Go, Python, and TypeScript, with a track record of rescuing struggling projects and architecting systems that scale. As a training expert for IT-Visions, I coach developers in modern web technologies, and I currently serve as interim CTO for a healthcare platform serving 3,000+ medical professionals.
 
-## What I'm up to
-
-- Building products and tools at Crossbow
-- Exploring modern web architectures
-- Occasionally writing code that works on the first try
+Deeply invested in AI and RAG systems, turning experimental ideas into practical solutions.
 
 ## Get in touch
 
 - [crossbow.de](https://crossbow.de)
 - [LinkedIn](https://linkedin.com/in/bastianwegge)
-
----
-
-*Based in Germany. Prefer simple solutions over clever ones.*
